@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/manzi/Downloads/**)",
+      "Bash(python -c ' *)",
+      "Bash(pip install *)",
+      "PowerShell(pip install python-pptx -q)",
+      "PowerShell(python -c \"from pptx import Presentation; print\\('OK'\\)\")",
+      "PowerShell(python -m pip install python-pptx)",
+      "PowerShell(python --version)",
+      "PowerShell(python -m pip --version)",
+      "PowerShell(npx create-next-app@latest \"C:\\\\Users\\\\manzi\\\\OneDrive\\\\Desktop\\\\healthxconnect-temp\" --typescript --tailwind --eslint --app --src-dir --use-npm 2>&1)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\manzi\\\\OneDrive\\\\Desktop\\\\healthxconnect-temp\" -Force | Where-Object { $_.Name -ne '.git' } | ForEach-Object { Copy-Item $_.FullName \"C:\\\\Users\\\\manzi\\\\OneDrive\\\\Desktop\\\\HealthXconnect\\\\$\\($_.Name\\)\" -Recurse -Force }; Remove-Item \"C:\\\\Users\\\\manzi\\\\OneDrive\\\\Desktop\\\\healthxconnect-temp\" -Recurse -Force -Confirm:$false)",
+      "Bash(npx next *)",
+      "Bash(npx tsc *)",
+      "PowerShell(Start-Sleep -Seconds 5; \\(Get-Content \"C:\\\\Users\\\\manzi\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-manzi-OneDrive-Desktop-HealthXconnect\\\\28844cb1-8067-471d-b858-5f2cbac37d74\\\\tasks\\\\bqenc455z.output\" -Tail 5\\) -join \"`n\")",
+      "PowerShell(Start-Sleep -Seconds 8; \\(Get-Content \"C:\\\\Users\\\\manzi\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-manzi-OneDrive-Desktop-HealthXconnect\\\\28844cb1-8067-471d-b858-5f2cbac37d74\\\\tasks\\\\bqenc455z.output\" -Tail 10\\) -join \"`n\")",
+      "mcp__Claude_in_Chrome__navigate",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "PowerShell(Start-Process \"http://localhost:3000\")",
+      "mcp__Claude_Preview__preview_start",
+      "PowerShell(Stop-Process -Id 26912 -Force -ErrorAction SilentlyContinue)",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"C:\\\\Users\\\\manzi\\\\OneDrive\\\\Desktop\\\\HealthXconnect\\\\src\\\\app\\\\admin\\\\users\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"C:\\\\Users\\\\manzi\\\\OneDrive\\\\Desktop\\\\HealthXconnect\\\\src\\\\app\\\\admin\\\\system-health\")",
+      "PowerShell(Get-Process -Name \"node\" -ErrorAction SilentlyContinue)",
+      "PowerShell(Stop-Process -Force -ErrorAction SilentlyContinue)",
+      "PowerShell(npx next build 2>&1)",
+      "PowerShell(git init)",
+      "PowerShell(git add -A)",
+      "PowerShell(git commit -m \"Initial commit: HealthBridge Connect MVP - AI-powered telemedicine platform for Rwanda\")"
+    ]
+  }
+}
